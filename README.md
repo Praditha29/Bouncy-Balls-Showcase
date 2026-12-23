@@ -16,9 +16,9 @@ Bouncy Balls is a colourful ball-popping game where players collect coins, use p
 |---|---|
 | ![Main Menu](Screenshots/main-menu.png) | ![Gameplay](Screenshots/gameplay.png) |
 
-| Store | Game Over |
-|---|---|
-| ![Store](Screenshots/store.png) | ![Game Over](Screenshots/game-over.png) |
+| Store | Game Over | Daily Missions |
+|---|---|---|
+| ![Store](Screenshots/store.png) | ![Game Over](Screenshots/game-over.png) | ![Daily Missions](Screenshots/daily_missions.png) |
 
 ## ✨ Features
 
