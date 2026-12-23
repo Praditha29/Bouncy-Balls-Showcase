@@ -7,7 +7,7 @@ Bouncy Balls is a colourful ball-popping game where players collect coins, use p
 ## 🎥 Gameplay Demo
 
 <p align="center">
-  <a href="Screenshots/gameplay.mp4">
+  <a href="Screenshots/gameplay_video.mp4">
     <img src="Screenshots/gameplay.jpeg" width="500">
   </a>
 </p>
