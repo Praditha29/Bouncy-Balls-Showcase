@@ -7,9 +7,13 @@ Bouncy Balls is a colourful ball-popping game where players collect coins, use p
 ## 🎥 Gameplay Demo
 
 <p align="center">
-  <a href="Screenshots/gameplay_video.mp4">
-    <img src="Screenshots/gameplay.jpeg" width="500">
+  <a href="https://github.com/Praditha29/Bouncy-Balls-Showcase/raw/refs/heads/main/Screenshots/gameplay_video.mp4">
+    <img src="./Screenshots/gameplay.jpeg" width="500">
   </a>
+</p>
+
+<p align="center">
+  <i>Click the image to watch the full gameplay demonstration.</i>
 </p>
 
 ## 📸 Screenshots
@@ -49,7 +53,7 @@ Android
 
 ## 📌 Project Status
 
-Production review / release status: [Update when applicable].
+Production review / release status: in review.
 
 ---
 
